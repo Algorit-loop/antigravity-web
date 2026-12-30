@@ -1,0 +1,11 @@
+
+  Antigravity server is running.
+
+  Server version:  2.43.0
+  CLI version:  1.6.6
+
+  ➜  Open in your browser:  http://localhost:18701/#t=2cc8461663bf38e13ee60254e72cd07b
+  Local only: don't expose this port or share the URL, it contains a sign-in token. For remote access use `ssh -L 18701:localhost:18701`.
+
+  Press Ctrl-C to stop the server.
+
